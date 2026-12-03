@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Surprise for Mita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gate-page">
+
+  <main class="gate-wrap">
+    <div class="gate-decoration">✳</div>
+
+    <p class="eyebrow">A PRIVATE LITTLE CELEBRATION</p>
+
+    <h1>Something special<br>is waiting for <em>you.</em></h1>
+
+    <p class="gate-description">
+      A little collection of memories, laughter,<br>
+      and wishes. But first, there's a secret.
+    </p>
+
+    <div class="lock-card">
+      <span class="lock-icon">⌑</span>
+      <p class="lock-label">ENTER THE SECRET CODE</p>
+
+      <div class="code-inputs" id="codeInputs">
+        <input maxlength="1" inputmode="numeric" aria-label="Digit 1">
+        <input maxlength="1" inputmode="numeric" aria-label="Digit 2">
+        <input maxlength="1" inputmode="numeric" aria-label="Digit 3">
+        <input maxlength="1" inputmode="numeric" aria-label="Digit 4">
+        <input maxlength="1" inputmode="numeric" aria-label="Digit 5">
+        <input maxlength="1" inputmode="numeric" aria-label="Digit 6">
+      </div>
+
+      <p class="gate-error" id="gateError"></p>
+      <button class="button button-dark" id="unlockButton">Open your surprise <span>↗</span></button>
+    </div>
+
+    <p class="gate-footer">MADE WITH A LITTLE LOVE & LOTS OF MEMORIES</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

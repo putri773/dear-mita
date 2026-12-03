@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Page of Wishes for Mita</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="wishes-page">
+
+  <header class="site-header">
+    <a class="brand" href="home.html">dear, mita<span>✳</span></a>
+    <span class="header-note">CHAPTER 05 / A PAGE OF WISHES</span>
+  </header>
+
+  <main class="wishes-container">
+
+    <section class="wishes-heading">
+      <p class="eyebrow">A LITTLE GARDEN OF HOPE</p>
+
+      <h1>
+        A thousand wishes<br>
+        for your <em>new chapter.</em>
+      </h1>
+
+      <p>
+        Setiap usia membawa cerita baru.
+        Tuliskan satu harapan kecil untuk Mita,
+        semoga suatu hari semuanya menjadi nyata.
+      </p>
+      <p>Kamu bisa tulis wish tiap hari loh:)</p>
+    </section>
+
+    <section class="wish-composer">
+
+      <div class="wish-card">
+        <div class="wish-card-top">
+          <span>01 / YOUR WISH</span>
+          <span>♡</span>
+        </div>
+
+        <label for="wishInput">
+          What do you wish for Mita?
+        </label>
+
+        <textarea
+          id="wishInput"
+          maxlength="500"
+          placeholder="Semoga di usia yang baru ini..."
+        ></textarea>
+
+        <div class="wish-form-bottom">
+          <span id="wishCounter">0 / 500</span>
+
+          <button
+            type="button"
+            class="button button-dark"
+            id="saveWishButton"
+          >
+            Save this wish <span>↗</span>
+          </button>
+        </div>
+
+        <p class="wish-feedback" id="wishFeedback" aria-live="polite"></p>
+      </div>
+
+    </section>
+
+    <section class="wish-wall">
+
+      <div class="wish-wall-heading">
+        <p class="eyebrow">LITTLE WORDS, BIG HOPES</p>
+        <h2>Wishes for <em>Mita.</em></h2>
+        <p>
+          Harapan sederhana yang semoga menemukan jalannya.
+        </p>
+      </div>
+
+      <div class="wish-list" id="wishList">
+        <div class="wish-empty" id="wishEmpty">
+          <span>✧</span>
+          <p>Your little garden is waiting for its first wish.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="wishes-closing">
+      <span class="closing-star">✳</span>
+      <p>May every little wish find its way to you.</p>
+      <span class="closing-heart">♡</span>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a href="letter.html">← PREVIOUS PAGE</a>
+    <span>06 / 08 · A THOUSAND WISHES ♡</span>
+    <a href="final.html">NEXT CHAPTER →</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
